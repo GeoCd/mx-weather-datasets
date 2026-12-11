@@ -86745,3 +86745,27 @@ DateTime,Station,Code,Country,State,City,Lat_num,Long_num,Elevation,Temperature(
 2026-12-09 21:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,63.0,43.0,48.0,8.0,0.0,23.14,WNW,Fair
 2026-12-09 22:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,61.0,41.0,48.0,9.0,0.0,23.15,WNW,Fair
 2026-12-09 23:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,59.0,43.0,55.0,6.0,0.0,23.16,E,Fair
+2026-12-10 00:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,57.0,41.0,55.0,6.0,0.0,23.16,E,Fair
+2026-12-10 01:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,55.0,43.0,63.0,3.0,0.0,23.15,E,Fair
+2026-12-10 02:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,54.0,46.0,77.0,0.0,0.0,23.14,CALM,Fair
+2026-12-10 03:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,51.0,46.0,84.5,7.5,0.0,23.14,E,Mostly Cloudy
+2026-12-10 04:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,50.0,46.0,87.0,6.5,0.0,23.14,ENE,Mist
+2026-12-10 05:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,50.0,46.0,87.0,2.0,0.0,23.16,E,Mist
+2026-12-10 06:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,52.0,48.0,88.0,0.0,0.0,23.17,CALM,Mist
+2026-12-10 07:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,50.0,46.0,87.0,6.0,0.0,23.18,NE,Mist
+2026-12-10 08:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,52.0,48.0,88.0,5.0,0.0,23.2,ENE,Mist
+2026-12-10 09:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,55.0,46.0,72.0,0.0,0.0,23.2,CALM,Mist
+2026-12-10 10:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,57.0,48.0,72.0,5.0,0.0,23.2,ENE,Haze
+2026-12-10 11:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,61.0,46.0,59.0,6.0,0.0,23.185000000000002,NE,Haze
+2026-12-10 12:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,65.0,45.5,49.0,3.5,0.0,23.165,CALM,Fair
+2026-12-10 13:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,68.0,46.0,46.0,0.0,0.0,23.13,CALM,Fair
+2026-12-10 14:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,72.0,45.5,39.5,4.0,0.0,23.11,ESE,Fair
+2026-12-10 15:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,72.0,45.0,38.0,3.0,0.0,23.1,NE,Fair
+2026-12-10 16:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,70.0,45.0,40.0,3.0,0.0,23.1,E,Partly Cloudy
+2026-12-10 17:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,66.0,48.0,52.0,9.0,0.0,23.1,NNE,Partly Cloudy
+2026-12-10 18:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,63.0,47.0,57.0,15.0,0.0,23.119999999999997,NE,Mostly Cloudy
+2026-12-10 19:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,61.0,46.0,59.0,9.0,0.0,23.15,WNW,Mostly Cloudy
+2026-12-10 20:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,57.0,46.0,67.0,10.5,0.0,23.175,W,Mostly Cloudy
+2026-12-10 21:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,55.0,45.0,67.0,9.0,0.0,23.2,NW,Partly Cloudy
+2026-12-10 22:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,54.0,45.0,72.0,2.0,0.0,23.2,E,Mostly Cloudy
+2026-12-10 23:00:00,MMMX,MEX,Mexico,Mexico City,Mexico city,19.4167,-99.0833,2238.0,54.0,45.0,72.0,7.0,0.0,23.2,E,Cloudy
